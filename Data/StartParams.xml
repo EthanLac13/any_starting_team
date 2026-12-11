@@ -176,4 +176,5 @@
   <GenFloor>floor</GenFloor>
   <GenWall>wall</GenWall>
   <GenUnbreakable>unbreakable</GenUnbreakable>
+  <SightShape>Circle</SightShape>
 </root>
